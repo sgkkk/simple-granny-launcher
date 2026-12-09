@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Кандовий Лаунчер</string>
+
+    <string name="home_empty_hint">Затисніть кнопку у правому верхньому куті на 3 секунди, щоб додати програми та ярлики.</string>
+    <string name="toast_launch_error">Не вдалося відкрити «%1$s»</string>
+    <string name="toast_shortcut_needs_default">Зробіть «Кандовий Лаунчер» лаунчером за замовчуванням для запуску ярликів.</string>
+
+    <string name="pin_dialog_title">Додати ярлик на головний екран?</string>
+    <string name="pin_dialog_message">Додати «%1$s» на головний екран?</string>
+    <string name="btn_add">Додати</string>
+    <string name="btn_cancel">Скасувати</string>
+    <string name="btn_save">Зберегти</string>
+    <string name="toast_shortcut_added">Ярлик «%1$s» додано на екран</string>
+
+    <string name="admin_title">Програми та ярлики</string>
+    <string name="tab_home">На екрані (%1$d)</string>
+    <string name="tab_apps">Усі програми</string>
+    <string name="tab_shortcuts">Ярлики</string>
+    <string name="btn_settings">⚙ Налаштування лаунчера</string>
+
+    <string name="home_tab_empty">На головному екрані ще немає пунктів.\nПерейдіть у «Усі програми», щоб додати додатки, або додайте ярлики з Радіо / Очистити все.</string>
+    <string name="shortcuts_tab_empty">Закріплених ярликів ще немає.\nСтворіть ярлики в «Кандове Радіо» або «Очистити все» — вони з’являться тут і на головному екрані.</string>
+
+    <string name="btn_on_home">✓ На екрані</string>
+    <string name="btn_add_to_home">+ На екран</string>
+    <string name="btn_open">Відкрити</string>
+    <string name="dialog_rename_title">Перейменувати пункт</string>
+
+    <string name="settings_title">Налаштування лаунчера</string>
+    <string name="settings_font_size">Розмір шрифту: %1$d sp</string>
+    <string name="settings_preview_text">Приклад: Включити Радіо НВ</string>
+    <string name="settings_default_launcher">Зробити лаунчером за замовчуванням</string>
+    <string name="btn_close">Закрити</string>
+</resources>

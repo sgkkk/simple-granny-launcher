@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kandove Launcher</string>
+
+    <string name="home_empty_hint">Hold the button in the top-right corner for 3 seconds to add apps and shortcuts.</string>
+    <string name="toast_launch_error">Cannot open “%1$s”</string>
+    <string name="toast_shortcut_needs_default">Set Kandove Launcher as default Home app to run shortcuts.</string>
+
+    <string name="pin_dialog_title">Add shortcut to Home?</string>
+    <string name="pin_dialog_message">Add “%1$s” to the main screen?</string>
+    <string name="btn_add">Add</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_save">Save</string>
+    <string name="toast_shortcut_added">Added “%1$s” to Home</string>
+
+    <string name="admin_title">Apps &amp; Shortcuts</string>
+    <string name="tab_home">Home (%1$d)</string>
+    <string name="tab_apps">All Apps</string>
+    <string name="tab_shortcuts">Shortcuts</string>
+    <string name="btn_settings">⚙ Launcher Settings</string>
+
+    <string name="home_tab_empty">No items on Home screen yet.\nSwitch to “All Apps” to add apps, or pin shortcuts from your Radio / Cleaner apps.</string>
+    <string name="shortcuts_tab_empty">No pinned shortcuts yet.\nPin shortcuts from Kandove Radio or Kandove Cleaner — they will appear here and on the Home screen.</string>
+
+    <string name="btn_on_home">✓ On Home</string>
+    <string name="btn_add_to_home">+ Home</string>
+    <string name="btn_open">Open</string>
+    <string name="dialog_rename_title">Rename item</string>
+
+    <string name="settings_title">Launcher Settings</string>
+    <string name="settings_font_size">Font size: %1$d sp</string>
+    <string name="settings_preview_text">Sample: Play Radio NV</string>
+    <string name="settings_default_launcher">Set as Default Launcher</string>
+    <string name="btn_close">Close</string>
+</resources>
